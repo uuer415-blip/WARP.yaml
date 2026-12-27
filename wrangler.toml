@@ -51,3 +51,5 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "71da498314b44d8c934ba91bc93a9f14"
+
+# trigger first git build
